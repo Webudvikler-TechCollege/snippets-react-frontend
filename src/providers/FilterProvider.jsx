@@ -1,26 +1,17 @@
 import { createContext, useContext, useState } from "react"
 
-
-export const FilterContext = createContext()
+const FilterContext = createContext()
 
 export const FilterProvider = ({ children }) => {
-    const [ isMember, setIsMember ] = useState(false)
-    const [ allowMusic, setAllowMusic ] = useState(false)
-    const [ allowSmoking, setAllowSmoking ] = useState(false)
-    const [ allowChildren, setAllowChildren ] = useState(false)
-    const [ allowPets, setAllowPets ] = useState(false)
+    const [ isSugarFree, setIsSugarFree ] = useState(false)
+    const [ price, setPrice ] = useState(20)
 
     return (
         <FilterContext.Provider value={{ 
-            isMember, 
-            allowMusic,
-            setAllowMusic,
-            allowSmoking,
-            setAllowSmoking,
-            allowChildren,
-            setAllowChildren,
-            allowPets,
-            setAllowPets 
+            isSugarFree, 
+            setIsSugarFree,
+            price, 
+            setPrice,
         }}>
             {children}
         </FilterContext.Provider>

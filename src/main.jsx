@@ -6,13 +6,16 @@ import { BrowserRouter } from 'react-router-dom'
 import { ErrorBoundary } from 'react-error-boundary'
 import { AuthProvider } from './providers/AuthProvider.jsx'
 import { ErrorFallback } from './components/ErrorFallback/ErrorFallback.jsx'
+import { FilterProvider } from './providers/FilterProvider.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <ErrorBoundary FallbackComponent={ErrorFallback}>
         <AuthProvider>
-          <App />
+          <FilterProvider>
+            <App />
+          </FilterProvider>
         </AuthProvider>
       </ErrorBoundary>
     </BrowserRouter>

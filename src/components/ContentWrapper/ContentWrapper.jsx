@@ -13,7 +13,6 @@ export const ContentWrapper = ({ title, subtitle, description, hidetitle, childr
   }
 
   return (
-    <>
       <section>
         <div>
           {!hidetitle && (
@@ -23,6 +22,5 @@ export const ContentWrapper = ({ title, subtitle, description, hidetitle, childr
         </div>
         <div>{children}</div>
       </section>
-    </>
   )
 }

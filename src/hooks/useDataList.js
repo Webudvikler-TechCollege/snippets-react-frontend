@@ -10,7 +10,7 @@ export const useDataList = () => {
 
     const getDataList = async () => {
       // API-endpoint
-      const url = `${import.meta.env.VITE_API_URL}/products`
+      const url = `/api/products`
       try {
         // Hent data (forventer JSON)
         const response = await fetch(url, {
