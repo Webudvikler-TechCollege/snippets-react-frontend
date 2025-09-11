@@ -4,7 +4,7 @@ const FilterContext = createContext()
 
 export const FilterProvider = ({ children }) => {
     const [ isSugarFree, setIsSugarFree ] = useState(false)
-    const [ price, setPrice ] = useState(20)
+    const [ price, setPrice ] = useState(15)
 
     return (
         <FilterContext.Provider value={{ 

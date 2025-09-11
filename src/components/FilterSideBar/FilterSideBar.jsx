@@ -17,7 +17,8 @@ export const FilterSideBar = () => {
                     min="0"
                     max="30"
                     step="5"
-                    name="price"
+                    name="price" 
+                    value={price}
                     onChange={(e) => setPrice(Number(e.target.value))}
                 />
             </div>
